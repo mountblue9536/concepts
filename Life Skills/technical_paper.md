@@ -35,7 +35,7 @@ The Application Layer is the topmost layer of the OSI model. It provides network
 
 ### **Layer 6: Presentation Layer**
 
-The Presentation Layer is responsible for translating and formatting data so that the receiving computer can understand it. It also handles encryption and compression.
+The Presentation Layer translates and formats data so the receiving computer can understand it. It also handles encryption and compression.
 
 **Functions:**
 
@@ -92,7 +92,7 @@ The Transport Layer provides end-to-end communication between devices. It divide
 
 ### **Layer 3: Network Layer**
 
-The Network Layer is responsible for routing data from the source device to the destination device across different networks.
+The Network Layer routes data from the source device to the destination device across different networks.
 
 **Functions:**
 
@@ -162,7 +162,7 @@ The Physical Layer is the lowest layer of the OSI model. It transmits raw binary
 
 ## **Real-World Application**
 
-When a user opens a website in a browser, the OSI model helps explain how communication takes place. The application layer handles the web request, while the transport layer manages data delivery. The network layer determines the destination using IP addresses. The data link and physical layers transmit the information through the network. At the receiving end, the data is processed through the layers until the website content reaches the browser.
+When a user opens a website in a browser, the OSI model helps explain how communication takes place. The application layer handles the web request, while the transport layer manages data delivery. The network layer uses IP addresses to determine the destination. The data link and physical layers transmit the information through the network. At the receiving end, the data passes through each layer until the website content is displayed in the browser.
 
 ## **Importance of the OSI Model**
 
@@ -181,6 +181,3 @@ The OSI model is an important concept in computer networking. Its seven layers e
 - [YouTube - OSI Model Explained](https://www.youtube.com/watch?v=vv4y_uOneC0)
 - [IBM - What Is the OSI Model?](https://www.ibm.com/think/topics/osi-model)
 - [Cloudflare - What Is the OSI Model?](https://www.cloudflare.com/learning/ddos/glossary/open-systems-interconnection-model-osi/)
-- [Cisco - The OSI Reference Model](https://www.cisco.com/c/dam/en/us/products/collateral/switches/catalyst-2950-series-switches/prod_white_paper0900aecd8013313e.pdf)
-
-
