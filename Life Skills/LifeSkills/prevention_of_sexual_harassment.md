@@ -1,6 +1,6 @@
-# Prevention of Sexual Harassment (POSH)
+# **Prevention of Sexual Harassment (POSH)**
 
-## 1. What kinds of behaviour cause sexual harassment?
+## **1. What kinds of behaviour cause sexual harassment?**
 
 Sexual harassment includes **unwelcome behaviour of a sexual nature** that makes someone feel uncomfortable, humiliated, intimidated, or unsafe at work. It can occur between people of different genders or the same gender. Examples include:
 
@@ -12,7 +12,7 @@ Sexual harassment includes **unwelcome behaviour of a sexual nature** that makes
 
 The MountBlue POSH document also identifies gender stereotyping, gender-based insults, unfair allocation of work or opportunities, and not taking complaints seriously as unacceptable workplace conduct. Such conduct may be discriminatory or contribute to a hostile work environment, even when it is not itself a sexual advance.
 
-## 2. What would I do if I faced or witnessed such behaviour?
+## **2. What would I do if I faced or witnessed such behaviour?**
 
 1. **Clearly object, if safe:** I would tell the person that the behaviour is unwelcome and ask them to stop. I would not confront someone if doing so could put anyone in danger.
 2. **Keep a record:** I would note the date, time, location, what happened, people involved, witnesses, and my response. I would preserve relevant messages, emails, or other evidence.
@@ -29,7 +29,7 @@ MountBlue's policy states that it follows a **zero-tolerance approach** and that
 
 **I would treat every complaint seriously, respect confidentiality, support the affected person, and help maintain a safe and respectful workplace.**
 
-## References
+## **References**
 
 1. [MountBlue POSH Document (PDF)](https://drive.google.com/file/d/1wrT03caeDwwKB50wV-MQ3hnm2wJZGuq2/view?usp=sharing)
 2. [Sexual Harassment Overview (2:47)](https://www.youtube.com/watch?v=Ue3BTGW3uRQ)
