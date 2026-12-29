@@ -24,7 +24,7 @@ The following are some strategies to practice active listening:
 
 8. Give Appropriate Feedback: Respond according to the speaker's message and emotions. Show empathy and make them feel heard and respected.
 
-## 9.  Reflective Listening
+## 2.  Reflective Listening
 
 ### Question 2: According to Fisher's model, what are the key points of Reflective Listening?
 
